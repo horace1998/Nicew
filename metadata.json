@@ -1,0 +1,6 @@
+{
+  "name": "SYNKIFY",
+  "description": "A dynamic K-Pop group registry and spatial ritual dashboard.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": []
+}
